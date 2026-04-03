@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wings Education Prep School | Best Play School in Uttam Nagar Delhi</title>
+<meta name="description" content="Wings Education Prep School in Vikas Nagar, Uttam Nagar Delhi. Best preschool, play school, nursery, LKG, UKG with safe environment and quality education.">
+<meta name="keywords" content="play school in uttam nagar, preschool in delhi, nursery school uttam nagar, best school vikas nagar">
+<meta name="author" content="Wings Education Prep School">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',sans-serif}
+
+/* HEADER */
+header{background:#007BFF;color:white;padding:20px;text-align:center}
+nav{background:#003d80;padding:10px;text-align:center}
+nav a{color:white;margin:10px;text-decoration:none}
+
+/* HERO */
+.hero{position:relative;height:300px;overflow:hidden}
+.hero img{width:100%;height:300px;object-fit:cover;position:absolute;opacity:0;transition:1s}
+.hero img.active{opacity:1}
+.hero-text{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:white;text-align:center}
+
+/* BUTTON */
+.btn{background:#ff9800;color:white;padding:10px 20px;border-radius:5px;text-decoration:none}
+
+/* SECTION */
+.section{padding:40px;text-align:center}
+
+/* GALLERY */
+.gallery{display:flex;flex-wrap:wrap;justify-content:center}
+.gallery img{width:220px;height:150px;object-fit:cover;margin:10px;border-radius:10px;cursor:pointer}
+
+/* LIGHTBOX */
+#lightbox{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);display:none;justify-content:center;align-items:center}
+#lightbox img{max-width:90%;max-height:90%}
+
+/* FOOTER */
+footer{background:#007BFF;color:white;text-align:center;padding:20px}
+
+/* WHATSAPP */
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:15px;border-radius:50%}
+
+/* CALL BUTTON */
+.callbtn{position:fixed;bottom:90px;right:20px;background:#007BFF;color:white;padding:15px;border-radius:50%;text-decoration:none;font-size:18px}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Wings Education Prep School - Best Play School in Uttam Nagar</h1>
+<h1>Wings Education Prep School</h1>
+<p>Vikas Nagar, Uttam Nagar, New Delhi</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#gallery">Gallery</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<img src="photo1.jpg" class="active">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<div class="hero-text">
+<h1>Where Learning Begins with Joy</h1>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+<h2>Our School Gallery - Play School Activities in Uttam Nagar</h2>
+<div class="gallery">
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+<img src="photo5.jpg">
+<img src="photo6.jpg">
+</div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" onclick="this.style.display='none'">
+<img id="lightbox-img">
+</div>
+
+<footer>
+<p><b>Keywords:</b> Play School in Uttam Nagar | Preschool in Delhi | Nursery School near me</p>
+<p>© 2026 Wings Education Prep School</p>
+</section>
+
+<!-- MAP -->
+<section class="section" id="map">
+<h2>Our Location - Vikas Nagar Uttam Nagar Delhi</h2>
+<iframe src="https://maps.google.com/maps?q=S-5%20Street%20No.%207a%20Vikas%20Nagar%20Uttam%20Nagar%20New%20Delhi&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="300" style="border:0;border-radius:10px;"></iframe>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+<h2>Parents Reviews</h2>
+<div style="max-width:900px;margin:auto;display:flex;flex-wrap:wrap;justify-content:center;">
+  <div class="card">⭐️⭐️⭐️⭐️⭐️ Excellent school environment and caring teachers.</div>
+  <div class="card">⭐️⭐️⭐️⭐️ My child enjoys learning here every day.</div>
+  <div class="card">⭐️⭐️⭐️⭐️⭐️ Best preschool in Vikas Nagar area.</div>
+</div>
+</section>
+
+<footer>
+
+<a class="whatsapp" href="https://wa.me/917011658108" target="_blank">💬</a>
+
+<script>
+// HERO SLIDER
+let i=0;
+let slides=document.querySelectorAll('.hero img');
+setInterval(()=>{
+slides.forEach(s=>s.classList.remove('active'));
+i=(i+1)%slides.length;
+slides[i].classList.add('active');
+},3000);
+
+// LIGHTBOX
+let imgs=document.querySelectorAll('.gallery img');
+let lightbox=document.getElementById('lightbox');
+let lightImg=document.getElementById('lightbox-img');
+
+imgs.forEach(img=>{
+img.onclick=()=>{
+lightbox.style.display='flex';
+lightImg.src=img.src;
+}
+});
+</script>
+
+
+
+<!-- CALL BUTTON -->
+<a class="callbtn" href="tel:7011658108">📞</a>
+
+</body>
+</html>
